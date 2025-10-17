@@ -1,0 +1,17 @@
+CV 2 – Mia Thompson
+Frontend Developer
+mia.thompson@email.com
+ | linkedin.com/in/miathompson
+
+Summary:
+Frontend Developer with 4 years of experience creating responsive web applications using React and Vue. Strong understanding of UI/UX principles and modern frontend tooling.
+
+Experience:
+
+Creative Web Co. (2021–Present): Developed interactive dashboards using React, integrated REST APIs, improved page load speed by 30%.
+
+DesignHub (2019–2021): Built responsive web pages with Vue.js, collaborated with designers to implement user-friendly interfaces.
+
+Skills: JavaScript, TypeScript, React, Vue.js, HTML/CSS, Figma, Git, REST APIs, Web Performance Optimization
+
+Education: B.Sc. in Software Engineering, City University, 2019

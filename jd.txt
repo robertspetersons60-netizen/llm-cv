@@ -1,0 +1,39 @@
+Job Description – Senior Python Developer
+Location: Remote
+
+Job Summary:
+We are seeking a Senior Python Developer to lead backend development for our cloud-based platform. The role involves building APIs, optimizing database performance, and mentoring team members.
+
+Responsibilities:
+
+Design and maintain RESTful APIs and microservices in Python.
+
+Optimize database queries and application performance.
+
+Collaborate with frontend developers to integrate services.
+
+Write unit and integration tests to ensure code quality.
+
+Mentor junior developers and conduct code reviews.
+
+Required Skills & Qualifications:
+
+5+ years of Python backend development experience.
+
+Experience with Python frameworks (Django, FastAPI).
+
+Strong knowledge of relational databases (PostgreSQL, MySQL).
+
+REST API design and development experience.
+
+Familiarity with Git, Docker, AWS, or other cloud platforms.
+
+Bachelor's degree in Computer Science or related field.
+
+Preferred Qualifications:
+
+Experience with CI/CD pipelines and container orchestration (Kubernetes).
+
+Knowledge of NoSQL databases (Redis, MongoDB).
+
+Previous team leadership or mentoring experience.

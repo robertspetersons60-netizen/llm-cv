@@ -1,0 +1,17 @@
+CV 3 – Daniel Kim
+Data Analyst
+daniel.kim@email.com
+ | linkedin.com/in/danielkim
+
+Summary:
+Data Analyst with 5 years of experience extracting insights from large datasets using Python and SQL. Skilled in data visualization and reporting to support business decisions.
+
+Experience:
+
+Insight Analytics (2020–Present): Analyzed sales and customer data, created dashboards in Tableau, optimized SQL queries for reporting.
+
+Market Research Co. (2017–2020): Conducted quantitative research, processed datasets with Python/Pandas, presented findings to stakeholders.
+
+Skills: Python, SQL, Pandas, NumPy, Tableau, Excel, Data Visualization, Reporting, Statistical Analysis
+
+Education: M.Sc. in Data Science, Global Tech University, 2020

@@ -1,0 +1,17 @@
+CV 1 – Lucas Morgan
+Backend Developer
+lucas.morgan@email.com
+ | github.com/lucasmorgan
+
+Summary:
+Backend Developer with 6 years of experience building scalable web services and APIs. Skilled in Python, Node.js, and cloud deployment. Enjoys mentoring junior developers and improving team workflows.
+
+Experience:
+
+NextGen Tech (2019–Present): Built microservices with Python/FastAPI, optimized PostgreSQL and Redis queries, deployed applications on AWS. Mentored 2 junior developers.
+
+ByteWorks Inc. (2016–2019): Developed backend APIs using Node.js/Express, integrated third-party services, collaborated in agile teams.
+
+Skills: Python, Node.js, FastAPI, Express, PostgreSQL, Redis, Docker, AWS, Git, CI/CD
+
+Education: B.Sc. in Computer Science, National University, 2016
